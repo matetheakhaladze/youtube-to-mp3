@@ -1,0 +1,1 @@
+# Paste one YouTube link per line (videos or playlists), then run run.bat
